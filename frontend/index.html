@@ -97,8 +97,8 @@ function logout() {
   S.token = S.role = S.name = null; route();
 }
 function route() {
-  $("who").innerHTML = S.token ? `${esc(S.name)} <button class="link" id="out">Log out</button>` : "";
-  if ($("out")) $("out").onclick = logout;
+  $("who").innerHTML = S.token ? `${esc(S.name)} <button class="link" id="logoutBtn">Log out</button>` : "";
+  if ($("logoutBtn")) $("logoutBtn").onclick = logout;
   if (!S.token) return viewLanding();
   if (S.role === "owner") return viewOwner("today");
   return viewCustomer();
