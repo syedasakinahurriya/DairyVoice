@@ -1,0 +1,7 @@
+services:
+  dairyvoice:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DAIRYVOICE_OWNER_PASSWORD: ${DAIRYVOICE_OWNER_PASSWORD:-owner123}
